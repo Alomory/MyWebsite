@@ -700,11 +700,11 @@ p {
 
 .featured-media {
   position: relative;
-  min-height: 470px;
+  height: 500px;
   background:
-    radial-gradient(80% 70% at 25% 15%, rgba(255, 64, 108, 0.18), transparent 60%),
-    radial-gradient(70% 80% at 85% 75%, rgba(255, 140, 0, 0.18), transparent 60%),
-    #0c0c0d;
+    radial-gradient(80% 70% at 20% 20%, rgba(56, 152, 255, 0.22), transparent 60%),
+    radial-gradient(70% 80% at 82% 75%, rgba(0, 210, 190, 0.16), transparent 60%),
+    #0a1624;
   overflow: hidden;
   border-right: 1px solid var(--line);
 }
@@ -713,37 +713,46 @@ p {
   content: "";
   position: absolute;
   inset: 0;
-  background: linear-gradient(180deg, transparent 60%, rgba(0, 0, 0, 0.28));
+  background: linear-gradient(180deg, transparent 55%, rgba(0, 0, 0, 0.3));
   pointer-events: none;
 }
 
 .screen {
-  position: absolute;
   display: block;
+  height: auto;
   border-radius: 18px;
   box-shadow: 0 30px 60px rgba(0, 0, 0, 0.45), 0 0 0 1px rgba(255, 255, 255, 0.08);
 }
 
-.screen--front {
-  width: 36%;
-  left: 10%;
-  top: 10%;
+.screen-stack {
+  position: absolute;
+  left: 11%;
+  top: 8%;
+  height: 84%;
   z-index: 2;
 }
 
+.screen--front {
+  position: relative;
+  height: 100%;
+  width: auto;
+}
+
 .screen--back {
-  width: 32%;
-  right: 9%;
-  top: 24%;
+  position: absolute;
+  height: 72%;
+  width: auto;
+  right: 10%;
+  top: 16%;
   z-index: 1;
-  opacity: 0.95;
+  opacity: 0.96;
 }
 
 .nettest-icon {
   position: absolute;
   z-index: 3;
-  left: calc(10% + 34%);
-  bottom: 9%;
+  right: -22px;
+  bottom: 8%;
   width: 56px;
   height: 56px;
   border-radius: 14px;
@@ -1187,7 +1196,7 @@ p {
   }
 
   .featured-media {
-    min-height: 420px;
+    height: 440px;
     border-right: 0;
     border-bottom: 1px solid var(--line);
   }
@@ -1267,15 +1276,16 @@ p {
   }
 
   .featured-media {
-    min-height: 380px;
+    height: 400px;
   }
 
-  .screen--front {
-    width: 46%;
+  .screen-stack {
+    height: 82%;
+    left: 10%;
   }
 
   .screen--back {
-    width: 40%;
+    height: 70%;
   }
 
   .nav-shell {
@@ -1312,24 +1322,23 @@ p {
 
 @media (max-width: 560px) {
   .featured-media {
-    min-height: 360px;
+    height: 380px;
   }
 
   .screen--back {
     display: none;
   }
 
-  .screen--front {
-    width: 52%;
+  .screen-stack {
     left: 50%;
+    top: 8%;
+    height: 84%;
     transform: translateX(-50%);
-    top: 12%;
   }
 
   .nettest-icon {
-    left: 50%;
-    transform: translateX(-50%);
-    bottom: 8%;
+    right: -18px;
+    bottom: 6%;
   }
 
   .hero-actions {

@@ -195,19 +195,22 @@
 
         <article class="featured-project reveal">
           <div class="featured-media">
-            <img class="screen screen--front" src="img/nettest-test.webp" alt="Net Test start screen with a large GO button and saved results" width="480" height="853" loading="eager" decoding="async">
-            <img class="screen screen--back" src="img/nettest-download.webp" alt="Net Test download speed gauge" width="480" height="853" loading="lazy" decoding="async">
-            <img class="nettest-icon" src="img/nettest-icon.webp" alt="" width="128" height="128" loading="lazy" decoding="async">
+            <div class="screen-stack">
+              <img class="screen screen--front" src="img/nettest-test.webp" alt="Net Test speed gauge showing download, upload, ping, and jitter with a GO button" width="540" height="1179" loading="eager" decoding="async" fetchpriority="high">
+              <img class="nettest-icon" src="img/nettest-icon.webp" alt="" width="128" height="128" loading="lazy" decoding="async">
+            </div>
+            <img class="screen screen--back" src="img/nettest-download.webp" alt="Net Test menu with history, settings, and theme options" width="540" height="1182" loading="lazy" decoding="async">
           </div>
           <div class="featured-body">
             <span class="status-badge"><span class="status-dot" aria-hidden="true"></span> Published on Google Play</span>
+            <p class="project-kicker">by AlomoryNet</p>
             <h3>Net Test — Internet Speed Test</h3>
             <p>A published Android app for measuring download and upload speeds with a clear real-time gauge and saved results, so you can compare connections over time.</p>
             <ul class="tag-list" aria-label="Technologies">
               <li>Android</li>
               <li>Network diagnostics</li>
             </ul>
-            <a class="btn btn-dark" href="https://play.google.com/store/apps/details?id=com.internet.network.speedtest" target="_blank" rel="noopener noreferrer">
+            <a class="btn btn-dark" href="https://play.google.com/store/apps/details?id=net.alomory.nettest" target="_blank" rel="noopener noreferrer">
               <svg class="icon icon--solid" aria-hidden="true"><use href="#i-play"></use></svg>
               View on Google Play
               <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg>
